@@ -33,7 +33,7 @@ def generate_markers(
 
     return canvas
 
-def save_markers(markers: np.ndarray, out_dir: str = "aruco_markers") -> None:
+def save_markers(markers: np.ndarray, out_dir: str = "assets\\aruco_markers") -> None:
     os.makedirs(out_dir, exist_ok=True)
     for i, marker in enumerate(markers):
         filename = os.path.join(out_dir, f"marker_{i}.png")
