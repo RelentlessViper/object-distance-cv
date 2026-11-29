@@ -102,7 +102,7 @@ Optionally, you can press `R` to start or stop recording a video. The recorded v
 
 ## Metrics
 
-To evaluate how accurately the algorithm calculates distance, I performed several measurements using a ruler and compared them with the values calculated by `detector.py`. The ruler measurements are treated as ground-truth values, while the camera measurements are the estimated values.
+To evaluate how accurately the algorithm calculates distance, I performed several measurements using a ruler and compared them with the values calculated by `detector.py`. The ruler measurements are treated as ground-truth values, while the camera measurements are the estimated values. All the values are computed over 15 different measurements.
 
 | Metric | Value |
 |---|---:|
@@ -110,6 +110,5 @@ To evaluate how accurately the algorithm calculates distance, I performed severa
 | RMSE | 0.706 |
 | STD | 0.691 |
 | Bias | +0.147 |
-| Number of measurements | 15 |
 
 All measurements are stored in `assets/measurements.csv` in centimeters.
